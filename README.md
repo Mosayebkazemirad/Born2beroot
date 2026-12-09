@@ -47,3 +47,5 @@ Through this project, a Debian virtual machine was configured with encrypted LVM
 Before launching the virtual machine, verify that the `.vdi` file hash matches the content of `signature.txt` in the root of this repository:
 ```bash
 sha1sum /path/to/Born2beRoot.vdi
+
+

@@ -1,0 +1,16 @@
+موضوع	دستور
+مشاهده Hostname	hostnamectl
+تغییر Hostname	sudo hostnamectl set-hostname login42
+مشاهده پارتیشن‌ها	lsblk
+مشاهده فضای دیسک	df -h
+مشاهده LVM	sudo lvs
+بررسی نصب sudo	sudo --version
+مشاهده گروه‌های کاربر	groups username
+بررسی UFW	sudo ufw status verbose
+باز کردن پورت 8080	sudo ufw allow 8080
+حذف قانون 8080	sudo ufw delete allow 8080
+بررسی SSH	sudo systemctl status ssh
+مشاهده پورت SSH	sudo ss -tlnp
+اتصال SSH	ssh -p 4242 username@IP
+مشاهده Cron	sudo crontab -l
+مشاهده IP	hostname -I

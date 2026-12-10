@@ -1,16 +1,24 @@
 question 1 
 1  snapshots controlieren
 
+
+
+
 2  sha1sum /goinfre/mkazemir/VirtualBox/Born2beRoot/Born2beRoot.vdi 
+
+
     
     or (
     sha1sum /goinfre/mkazemir/VirtualBox/Born2beRoot/Born2beRoot.vdi | awk '{print $1}' > si.txt
     diff <(sha1sum /goinfre/mkazemir/VirtualBox/Born2beRoot/Born2beRoot.vdi | awk '{print $1}') si.txt
     muss kein Ausgabe sein
     wenn gibt es Ausgabe danan ist falsche
-    )
+     )
 
  question 2
+
+
+
 
  README
 
@@ -18,6 +26,8 @@ question 1
   AppArmor vs SELinux
   UFW vs firewalld
   VirtualBox vs UTM
+
+  
 
   ( 
     sudo echo hello
@@ -32,9 +42,13 @@ question 1
 
 question 3
 
+
+
    sudo systemctl status cron
 
    
+
+
 question 4
     Check that the UFW service is started with the help of the learner being evaluated.
     sudo ufw status verbose
